@@ -1,0 +1,26 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package pbo2_2310010588;
+import frame.framePemimpin;
+import frame.frameKonsultan;
+import frame.frameLayanan;
+import frame.framePelanggan;
+import frame.framePembayaran;
+import frame.frameUtama;
+/**
+ *
+ * @author DADADADA
+ */
+public class Pbo2_2310010588 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        new frameUtama().setVisible(true);
+    }
+    
+}
